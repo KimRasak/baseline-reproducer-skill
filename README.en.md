@@ -133,6 +133,8 @@ ln -s "$(pwd)/baseline-reproducer" ~/.codex/skills/baseline-reproducer
 
 Then ask: “Use `$baseline-reproducer` to audit this paper's official artifacts and reproduce the strongest claim the public release supports.”
 
+> **Runtime note:** When invoked, a skill automatically loads `SKILL.md`, not the repository-root README. To make this README’s grading rules available at runtime, the project syncs its grading sections into `references/grading-rubric.md`, and `SKILL.md` requires that packaged rubric to be read before grading.
+
 
 ## Glossary
 
